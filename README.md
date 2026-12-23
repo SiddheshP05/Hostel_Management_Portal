@@ -206,21 +206,3 @@ http://localhost:8080/HostelManagementPortal
 
 ---
 
-# 📖 Author
-
-**Omkar Potangale**
-
-🔗 Portfolio
-https://omkarpotangale.tech
-
-📧 Email
-[omkarpotangale@gmail.com](mailto:omkarpotangale@gmail.com)
-
-🔗 LinkedIn
-https://www.linkedin.com/in/omkarpotangale/
-
----
-
-<p align="center">
-© 2026 Omkar Potangale
-</p>
